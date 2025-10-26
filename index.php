@@ -172,6 +172,9 @@ tulisNama();
 <div class="section">
 <h2>7. Input Nama dan Umur</h2>
 <div class="output">
+    <?php 
+echo "<a href=vars.php?nama=Merapi&alamat=Sleman>Gunung</a>"; 
+?> 
 <form action="welcome.php" method="post"> 
 Nama: <input type="text" name="nama" /> 
 Umur: <input type="text" name="umur" /> 
