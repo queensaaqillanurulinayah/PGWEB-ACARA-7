@@ -140,6 +140,14 @@ while ($i <= 5) {
     $i++;
 }
 
+$i=0; 
+do 
+{ 
+$i++; 
+echo "Angka " . $i . "<br />"; 
+} 
+while ($i<5); 
+
 for ($i=1; $i<=5; $i++) 
 { 
 echo "Hello Queensa!<br />"; 
